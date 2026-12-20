@@ -1,81 +1,72 @@
-
 <div align="center">
 
-# ୨୧ Hey, I'm Eshal Khalid!
+# Eshal Khalid
 
-### AI Student • Developer • Curious Mind ✨
+**Artificial Intelligence Student · AI/ML Developer**
 
-*Turning ideas into intelligent solutions, one project at a time.*
+*Building thoughtful technology, one idea at a time.*
 
+[LinkedIn](https://www.linkedin.com/in/eshal-khalid) · [GitHub](https://github.com/eshalkhalid1)
 
+✿
 
 </div>
 
----
+## About
 
-## 🌷 A little about me
+I'm an undergraduate Artificial Intelligence student at the University of Management and Technology, interested in building practical AI applications that make technology more useful and accessible.
 
-- 🎓 Undergraduate Artificial Intelligence student.
-- 🤖 Interested in Machine Learning, Generative AI & NLP.
-- 💡 Love building practical AI-powered applications.
-- 🌱 Currently exploring Agentic AI and intelligent systems.
-- ✨ Always learning, experimenting and building something new.
+My interests include machine learning, generative AI, natural language processing, and intelligent systems. I enjoy exploring ideas across the AI and software development space — from early prototypes to working applications.
 
-## 💻 Tech & Interests
+- 🎓 BS Artificial Intelligence
+- 🤖 Interested in Generative AI, NLP, Machine Learning & Computer Vision
+- 🛠️ Building with Python and modern web technologies
+- 🌱 Currently exploring agentic and voice-based AI
 
-**Languages & Development**
+## Selected Projects
 
-![Python](https://img.shields.io/badge/Python-9B8AC4?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-E6B8D7?style=flat-square&logo=javascript&logoColor=white)
+| Project | Overview | Technologies |
+|---|---|---|
+| [Samjho AI](https://github.com/eshalkhalid1/smjho-ai) | Bilingual text simplification that turns complex English or Urdu notices into clear explanations, summaries, key information and actionable next steps. | Python · Streamlit · Gemini API |
+| [ZUBAAN](https://github.com/eshalkhalid1/Zubaan) | A voice-first Urdu assistant designed to make information about public services easier to access through natural conversation. | React · TypeScript · Express · PostgreSQL · Voice AI |
+| [KRR Family Knowledge Base](https://github.com/eshalkhalid1/KRR-Family-Knowledge-Base) | A knowledge-representation project combining family relationship facts, logic-based reasoning and conversational interfaces. | Prolog · AIML · Neo4j · Python |
+| [Snake Species Classifier](https://github.com/eshalkhalid1/Snake-Species-Classifier) | An image-classification project exploring a machine-learning workflow for snake species identification. | Python · TensorFlow · Streamlit |
 
-**AI & Machine Learning**
+## Technical Toolkit
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-CDB4DB?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative_AI-E6B8D7?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-D8B4E2?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-CDB4DB?style=flat-square)
+**Languages**
 
-## 🚀 Projects I'm building
+![Python](https://img.shields.io/badge/Python-8E7AAE?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-B99BB5?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-8E7AAE?style=flat-square&logo=typescript&logoColor=white)
+![Prolog](https://img.shields.io/badge/Prolog-B99BB5?style=flat-square)
 
-| Project | Description |
-|---|---|
-| 🌸 Samjho AI | Making complex text easier to understand through AI-powered simplification. |
-| 📦 BorrowBox | An AI-powered peer-to-peer borrowing and rental marketplace. |
-| 🧠 KRR Family Knowledge Base | Exploring knowledge representation and reasoning. |
-| 🐍 Snake Species Classifier | A machine learning classification project. |
+**AI & Data**
 
-## 📊 GitHub Journey
+![TensorFlow](https://img.shields.io/badge/TensorFlow-8E7AAE?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/scikit--learn-B99BB5?style=flat-square&logo=scikitlearn&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E7AAE?style=flat-square&logo=googlegemini&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-B99BB5?style=flat-square&logo=neo4j&logoColor=white)
+
+**Development**
+
+![React](https://img.shields.io/badge/React-8E7AAE?style=flat-square&logo=react&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-B99BB5?style=flat-square&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8E7AAE?style=flat-square&logo=postgresql&logoColor=white)
+![Express](https://img.shields.io/badge/Express-B99BB5?style=flat-square&logo=express&logoColor=white)
+
+## Currently Exploring
+
+AI-powered search, agentic workflows, and human-centred applications — including **BorrowBox**, a peer-to-peer borrowing platform with AI-assisted discovery and listing features.
+
+## Let's Connect
+
+Interested in AI, collaborative projects, and building technology with real-world impact.
+
+[LinkedIn](https://www.linkedin.com/in/eshal-khalid) · [GitHub](https://github.com/eshalkhalid1)
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eshalkhalid1&show_icons=true&theme=buefy&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eshalkhalid1&layout=compact&theme=buefy&hide_border=true)
+*with curiosity & a little bit of ✿*
 
 </div>
-
----
-
-<div align="center">
-
-### ♡ Thanks for stopping by!
-
-*Learning something new every day.*
-
-</div>
-
-
-<!--
-**eshalkhalid1/eshalkhalid1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
