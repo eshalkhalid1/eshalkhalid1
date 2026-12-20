@@ -7,8 +7,7 @@
 
 *Turning ideas into intelligent solutions, one project at a time.*
 
-[![GitHub followers](https://img.shields.io/github/followers/eshalkhalid1?style=flat&color=d8b4e2&label=Followers)](https://github.com/eshalkhalid1)
-[![Profile Views](https://komarev.com/ghpvc/?username=eshalkhalid1&color=e6b8d7&style=flat&label=Profile+Views)](https://github.com/eshalkhalid1)
+
 
 </div>
 
