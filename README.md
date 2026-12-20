@@ -1,29 +1,35 @@
 <div align="center">
 
-# Eshal Khalid
+<img src="https://capsule-render.vercel.app/api?type=soft&color=F6EAF2,EEE7F6&height=145&section=header&text=Eshal%20Khalid&fontSize=42&fontColor=665477&animation=fadeIn&fontAlignY=52" width="100%" alt="Eshal Khalid — AI developer"/>
 
 **Artificial Intelligence Student · AI/ML Developer**
 
 *Building thoughtful technology, one idea at a time.*
 
-[LinkedIn](https://www.linkedin.com/in/eshal-khalid) · [GitHub](https://github.com/eshalkhalid1)
+[LinkedIn](https://www.linkedin.com/in/eshal-khalid)　✿　[GitHub](https://github.com/eshalkhalid1)
 
-✿
+<sub>୨୧　✧　⋆｡°✩　✿　✧　୨୧</sub>
 
 </div>
 
-## About
+## ୨୧ About
 
 I'm an undergraduate Artificial Intelligence student at the University of Management and Technology, interested in building practical AI applications that make technology more useful and accessible.
 
-My interests include machine learning, generative AI, natural language processing, and intelligent systems. I enjoy exploring ideas across the AI and software development space — from early prototypes to working applications.
+My interests include machine learning, generative AI, natural language processing, and intelligent systems. I enjoy exploring ideas across AI and software development — from early prototypes to working applications.
 
 - 🎓 BS Artificial Intelligence
 - 🤖 Interested in Generative AI, NLP, Machine Learning & Computer Vision
 - 🛠️ Building with Python and modern web technologies
 - 🌱 Currently exploring agentic and voice-based AI
 
-## Selected Projects
+<div align="center">
+
+✿ ─────────────── ⋆｡°✩ ─────────────── ✿
+
+</div>
+
+## ✧ Selected Projects
 
 | Project | Overview | Technologies |
 |---|---|---|
@@ -32,11 +38,19 @@ My interests include machine learning, generative AI, natural language processin
 | [KRR Family Knowledge Base](https://github.com/eshalkhalid1/KRR-Family-Knowledge-Base) | A knowledge-representation project combining family relationship facts, logic-based reasoning and conversational interfaces. | Prolog · AIML · Neo4j · Python |
 | [Snake Species Classifier](https://github.com/eshalkhalid1/Snake-Species-Classifier) | An image-classification project exploring a machine-learning workflow for snake species identification. | Python · TensorFlow · Streamlit |
 
-## Technical Toolkit
+<div align="center">
+
+✿ ─────────────── ⋆｡°✩ ─────────────── ✿
+
+</div>
+
+## ✧ Technical Toolkit
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-8E7AAE?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-B99BB5?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-8E7AAE?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-B99BB5?style=flat-square&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-8E7AAE?style=flat-square&logo=typescript&logoColor=white)
 ![Prolog](https://img.shields.io/badge/Prolog-B99BB5?style=flat-square)
@@ -55,17 +69,17 @@ My interests include machine learning, generative AI, natural language processin
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8E7AAE?style=flat-square&logo=postgresql&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-B99BB5?style=flat-square&logo=express&logoColor=white)
 
-## Currently Exploring
+## ✧ Currently Exploring
 
 AI-powered search, agentic workflows, and human-centred applications — including **BorrowBox**, a peer-to-peer borrowing platform with AI-assisted discovery and listing features.
 
-## Let's Connect
-
-Interested in AI, collaborative projects, and building technology with real-world impact.
-
-[LinkedIn](https://www.linkedin.com/in/eshal-khalid) · [GitHub](https://github.com/eshalkhalid1)
-
 <div align="center">
+
+<sub>୨୧　✧　⋆｡˚　✿　˚｡⋆　✧　୨୧</sub>
+
+**Let's connect**
+
+[LinkedIn](https://www.linkedin.com/in/eshal-khalid)　✿　[GitHub](https://github.com/eshalkhalid1)
 
 *with curiosity & a little bit of ✿*
 
