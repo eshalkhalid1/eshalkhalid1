@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F6EAF2,EEE7F6&height=145&section=header&text=Eshal%20Khalid&fontSize=42&fontColor=665477&animation=fadeIn&fontAlignY=52" width="100%" alt="Eshal Khalid — AI developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F6EAF2,EEE7F6&height=165&section=header&text=Eshal%20Khalid&fontSize=44&fontColor=665477&animation=fadeIn&fontAlignY=58" width="100%" alt="Eshal Khalid — AI developer"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9A7AAE&center=true&vCenter=true&width=560&lines=Artificial+Intelligence+Student;Building+with+AI%2C+code+%26+curiosity;Exploring+GenAI+%7C+NLP+%7C+Computer+Vision" alt="Typing SVG" /></a>
 
 **Artificial Intelligence Student · AI/ML Developer**
 
@@ -74,6 +76,12 @@ My interests include machine learning, generative AI, natural language processin
 AI-powered search, agentic workflows, and human-centred applications — including **BorrowBox**, a peer-to-peer borrowing platform with AI-assisted discovery and listing features.
 
 <div align="center">
+
+✿ ─────────────── ⋆｡°✩ ─────────────── ✿
+
+### ✧ My contribution garden
+
+<img src="https://raw.githubusercontent.com/eshalkhalid1/eshalkhalid1/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" width="100%"/>
 
 <sub>୨୧　✧　⋆｡˚　✿　˚｡⋆　✧　୨୧</sub>
 
